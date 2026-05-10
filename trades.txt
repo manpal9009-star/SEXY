@@ -1,0 +1,19 @@
+--- MANPAL'S QUANT TRADING JOURNAL ---
+Generated on: 2026-05-07 20:40
+----------------------------------------
+Ticker: NVDA | Side: OrderSide.SELL | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: GOOGL | Side: OrderSide.SELL | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: AMD | Side: OrderSide.SELL | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: GOOGL | Side: OrderSide.BUY | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: NVDA | Side: OrderSide.BUY | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: TSLA | Side: OrderSide.SELL | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: TSLA | Side: OrderSide.BUY | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: AMD | Side: OrderSide.BUY | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: TSLA | Side: OrderSide.SELL | Qty: 1 | Status: OrderStatus.FILLED
+Ticker: TSLA | Side: OrderSide.BUY | Qty: 1 | Status: OrderStatus.FILLED
+2026-05-08 19:37 | AMD | EXIT: $447.13 | P/L: +1.55% | MASTER KILL SWITCH
+2026-05-08 19:37 | GOOGL | EXIT: $399.41 | P/L: -0.12% | MASTER KILL SWITCH
+2026-05-08 19:37 | NVDA | EXIT: $215.31 | P/L: -0.47% | MASTER KILL SWITCH
+2026-05-08 19:37 | TSLA | EXIT: $428.97 | P/L: +0.67% | MASTER KILL SWITCH
+2026-05-10 01:49 | BTCUSD | EXIT: $80658.11 | P/L: -0.24% | MASTER KILL SWITCH
+2026-05-10 01:49 | ETHUSD | EXIT: $2326.60 | P/L: -0.16% | MASTER KILL SWITCH
